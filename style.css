@@ -1,0 +1,61 @@
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+body {
+   font-family: 'Barlow', san-serif;
+   font-size: 16px;
+}
+
+
+header {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+}
+
+nav ul {
+   display: flex;
+   gap: 10px;
+   list-style: none;
+}
+
+main {
+   max-width: 1200px;
+   margin: 0 auto;
+}
+
+.card-grid {
+   display: flex;
+   gap: 15px;
+}
+
+.card {
+   background-color: #eee;
+   padding: 10px;
+}
+/* ================== */
+.s1 .card {
+   height: 200px;
+   flex: 1 1 30%;
+
+   background-size: cover;
+   background-position: center;
+
+   display: flex;
+   flex-direction: column;
+   justify-content: flex-end;
+}
+
+.s1 .card1 {
+   background-image: url('images/0-experimental.avif');
+}
+.s1 .card2 {
+   background-image: url('images/0-ai.avif');
+}
+.s1 .card3 {
+   background-image: url('images/0-360.avif');
+}
+/* ================== */
